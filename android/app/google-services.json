@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1794203049",
+    "project_id": "rescuelink-d5326",
+    "storage_bucket": "rescuelink-d5326.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1794203049:android:787f9bd0a8bc9acc6d78b8",
+        "android_client_info": {
+          "package_name": "com.example.rescuelink_plus"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDEN4crhL36az0Q6UjmG7BrF_BZEj6_gKE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
